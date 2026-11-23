@@ -1,22 +1,5 @@
 # Edge Computer Vision Course
 
-## 🎓 Pragmatic AI Labs | Join 1M+ ML Engineers
-
-### 🔥 Hot Course Offers:
-* 🤖 [Master GenAI Engineering](https://ds500.paiml.com/learn/course/0bbb5/) - Build Production AI Systems
-* 🦀 [Learn Professional Rust](https://ds500.paiml.com/learn/course/g6u1k/) - Industry-Grade Development
-* 📊 [AWS AI & Analytics](https://ds500.paiml.com/learn/course/31si1/) - Scale Your ML in Cloud
-* ⚡ [Production GenAI on AWS](https://ds500.paiml.com/learn/course/ehks1/) - Deploy at Enterprise Scale
-* 🛠️ [Rust DevOps Mastery](https://ds500.paiml.com/learn/course/ex8eu/) - Automate Everything
-
-### 🚀 Level Up Your Career:
-* 💼 [Production ML Program](https://paiml.com) - Complete MLOps & Cloud Mastery
-* 🎯 [Start Learning Now](https://ds500.paiml.com) - Fast-Track Your ML Career
-* 🏢 Trusted by Fortune 500 Teams
-
-Learn end-to-end ML engineering from industry veterans at [PAIML.COM](https://paiml.com)
-
-
 ## Github Actions
 
 ![Python application test with Github Actions](https://github.com/noahgift/edge-computer-vision/workflows/Python%20application%20test%20with%20Github%20Actions/badge.svg)
@@ -89,3 +72,11 @@ His most recent online courses are:
 *   [Microservices with this Udacity DevOps Nanodegree (Udacity, 2019)](https://www.udacity.com/course/cloud-dev-ops-nanodegree--nd9991)
 *   [Command Line Automation in Python (DataCamp, 2019)](https://www.datacamp.com/instructors/ndgift)
 *   [AWS Certified Cloud Practitioner 2020-Real World & Pragmatic](https://www.udemy.com/course/aws-certified-cloud-practitioner-2020-real-world-pragmatic/?referralCode=CAC679A7D08212773428)
+
+<!-- funnel:start -->
+---
+
+**Learn MLOps end to end:** [Machine Learning with Databricks and MLflow (Coursera)](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=readme&utm_campaign=funnel_2026q4&utm_content=edge-computer-vision) · [MLOps specialization, Duke (Coursera)](https://www.coursera.org/specializations/mlops-machine-learning-duke?utm_source=github&utm_medium=readme&utm_campaign=funnel_2026q4&utm_content=edge-computer-vision) · [Machine Learning Operations program (edX)](https://www.edx.org/certificates/professional-certificate/ai-machine-learning-operations?utm_source=github&utm_medium=readme&utm_campaign=funnel_2026q4&utm_content=edge-computer-vision)
+
+More courses from [Noah Gift](https://github.com/noahgift) and Pragmatic AI Labs.
+<!-- funnel:end -->
